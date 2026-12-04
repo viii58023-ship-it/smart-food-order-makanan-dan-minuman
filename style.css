@@ -1,0 +1,217 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background: #f5f7f6;
+    color: #173b2c;
+}
+
+.block-container {
+    max-width: 1250px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background: #123b2b;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+.sidebar-brand {
+    padding: 15px 5px 25px;
+}
+
+.sidebar-brand h2 {
+    color: white !important;
+    margin: 0;
+}
+
+.sidebar-brand p {
+    color: #a6c9b5;
+    font-size: 12px;
+}
+
+/* HEADER */
+h1, h2, h3 {
+    color: #153b2d !important;
+    font-weight: 800 !important;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #123b2b, #168653);
+    padding: 35px;
+    border-radius: 24px;
+    color: white;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(20,90,50,0.12);
+}
+
+.hero h2 {
+    color: white !important;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.hero p {
+    color: #d4ebdc;
+    font-size: 14px;
+}
+
+.hero-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #b9e8c8;
+}
+
+/* FOOD CARD */
+.food-card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #e5eee7;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.03);
+    transition: all 0.25s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.food-emoji {
+    background: #eff8f1;
+    border-radius: 15px;
+    padding: 18px;
+    text-align: center;
+    font-size: 48px;
+}
+
+.food-name {
+    font-size: 18px;
+    font-weight: 800;
+    margin-top: 12px;
+    color: #173b2c;
+}
+
+.food-description {
+    color: #89978e;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.food-price {
+    color: #168653;
+    font-size: 19px;
+    font-weight: 900;
+    margin-top: 12px;
+}
+
+/* STAT CARD */
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    border: 1px solid #e5eee7;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.stat-label {
+    color: #829087;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.stat-value {
+    color: #168653;
+    font-size: 25px;
+    font-weight: 900;
+    margin-top: 8px;
+}
+
+/* SMART HOME */
+.device-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    border: 1px solid #e5eee7;
+    margin-bottom: 12px;
+}
+
+.device-icon {
+    font-size: 38px;
+}
+
+/* CHECKOUT */
+.checkout-card {
+    background: #e9f7ed;
+    border: 1px solid #ccebd4;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.checkout-total {
+    font-size: 30px;
+    font-weight: 900;
+    color: #168653;
+    margin-top: 8px;
+}
+
+/* BUTTON */
+.stButton > button {
+    background: #168653;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    min-height: 43px;
+    transition: all 0.25s ease;
+}
+
+.stButton > button:hover {
+    background: #106a40;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(22,134,83,0.2);
+}
+
+/* INPUT */
+.stSelectbox div[data-baseweb="select"] > div,
+.stNumberInput input {
+    border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #8b9a90;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        padding: 22px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
